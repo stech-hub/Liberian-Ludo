@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:system-ui,Arial;
+background:#0b3d91;
+color:#fff;
+text-align:center;
+}
+header{padding:10px}
+#controls{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+align-items:center;
+}
+button{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+canvas{
+display:block;
+margin:12px auto;
+background:#fff;
+border-radius:24px;
+}
+footer{padding:10px;opacity:.8}
